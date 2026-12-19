@@ -1,0 +1,13 @@
+node_modules/
+out/
+dist/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.secrets/
+music/*.mp3
+music/*.m4a
+music/*.flac
+# Local user data lives in Electron userData (%APPDATA%/life-os), never in the repo
